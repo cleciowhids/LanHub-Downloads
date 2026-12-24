@@ -1,11 +1,12 @@
 # LanHub Downloads
 
-Repositório público só para os instaladores/APKs de release do LanHub APP.
-Não tem código-fonte aqui — o código fica nos repositórios privados da organização.
-
-## Baixar a versão mais recente
+Instaladores oficiais do LanHub APP. Os links abaixo apontam sempre para a versão mais recente e funcionam sem login.
 
 - **Windows**: https://github.com/cleciowhids/LanHub-Downloads/releases/latest/download/LanHubSetup.exe
 - **Android**: https://github.com/cleciowhids/LanHub-Downloads/releases/latest/download/LanHubCloud.apk
 
-Esses links sempre apontam para a última release publicada e funcionam sem login.
+## Código-fonte do app Android
+
+O LanHub Cloud para Android é uma versão modificada do [Moonlight Android](https://github.com/moonlight-stream/moonlight-android), distribuída sob a licença GNU GPLv3. O código-fonte correspondente ao APK está em:
+
+https://github.com/cleciowhids/LanHub-Downloads/releases/latest/download/LanHubCloud-android-codigo-fonte.zip
